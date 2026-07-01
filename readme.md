@@ -172,3 +172,5 @@ pip install customtkinter pandas openpyxl matplotlib
 3. 快速统计高频业务接口、异常报错总量
 4. 导出日志报表用于安全复盘、攻击溯源
 5. 无外网、无服务器环境下离线日志分析
+![输入图片说明](%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260701203219_6251_4.png)
+![输入图片说明](%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260701203231_6252_4.png)
